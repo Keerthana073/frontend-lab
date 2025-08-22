@@ -1,0 +1,66 @@
+body {
+  font-family:'Courier New', Courier, monospace;
+  background:lightyellow;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  
+}
+
+.container {
+  background: #454545;
+  padding: 30px;
+  border-radius: 8px;
+  width: 400px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  background-image: url(img2.jpg);
+}
+
+h1 {
+  text-align: center;
+}
+
+.input-group {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  background-color:aliceblue;
+  
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fff;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.task-text {
+  flex: 1;
+}
+
+.action-buttons button {
+  margin-left: 5px;
+}
+
